@@ -5,7 +5,7 @@ The SVD is one the most commonly used mathematical techniques seen in machine le
 ### Introduction
 The SVD, as the name implies, is a decomposition of a matrix into several components. As an example, consider any arbitrary matrix **_A_** whose dimension is _n_ x _d_. We want to ultimately show that the SVD of **_A_** is:
 
-**_A_** = **_U_** **_S_** **_V_**^T
+![](http://mathurl.com/hxos675)
 
 where **_U_**, **_V_**, and **_S_** are the left-hand singular vectors, right-hand singular vectors, and singular values, respectively. Many details are omitted here, but by the end of this tutorial, the meaning of each term will be (hopefully) clearer.
 
