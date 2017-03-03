@@ -11,9 +11,14 @@ where **_U_**, **_V_**, and **_S_** are the left-hand singular vectors, right-ha
 
 To begin our journey, recall from Linear Algebra class one of the definitions of eigenvalues and eigenvectors. Given the same matrix **_A_**
 
-TO BE CONTINUED
+INTRODUCTION TBD
 
 ### Summary
+PROOF SUMMARY TBD
+
+By keeping the largest singular vectors and the respective left/right-hand singular vectors, we can actually reconstruct the original matrix **_A_** with little error.
+
+Furthermore, 
 
 ### References
 If you want a more detailed (and rigorous) account on SVD and PCA, here are detailed notes by [Daniel Hsu](http://www.cs.columbia.edu/~djhsu/coms4772-f16/lectures/notes-pca.pdf) (Columbia University)
