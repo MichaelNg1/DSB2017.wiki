@@ -1,4 +1,6 @@
 # Singular Value Decomposition (SVD)
+> WARNING: This page is a "side-project" to clearly explain certain concepts in layman's terms; however, with the absence of a good equation editor, this page might not be completed here. See the reference for a good introduction.
+
 ### Overview
 The SVD is one the most commonly used mathematical techniques seen in machine learning, signal processing, and other applied math fields. To fully understand what the purpose of SVD is (and subsequently why Principal Component Analysis is useful), we need to understand how the SVD of a matrix is derived. The goal of this tutorial, however, is not to be a rigorous proof on all aspects of PCA and SVD, but to give better intuition as to what purpose these operations serve. Basic understanding of Linear Algebra will be assumed.
 
