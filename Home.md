@@ -9,7 +9,7 @@ These articles look at linear models to robustly classify images by exploiting t
 
 1. [Robust Face Recognition via Sparse Representation (2009)](http://www.columbia.edu/~jw2966/papers/WYGSM09-PAMI.pdf)
 2. [Towards a Practical Face Recognition System: Robust Alignment and Illumination by Sparse Representation (2012)](http://www.columbia.edu/~jw2966/papers/WWGZMM12-PAMI.pdf)
-3. [Sparsity and Robustness in Face Recognition: A tutorial on how to apply the models and tools correctly](https://arxiv.org/pdf/1111.1014.pdf)
+3. [Sparsity and Robustness in Face Recognition: A tutorial on how to apply the models and tools correctly (2011)](https://arxiv.org/pdf/1111.1014.pdf)
 
 ### Convolutional Dictionary Learning
 
