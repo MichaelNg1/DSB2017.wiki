@@ -9,9 +9,11 @@ These articles look at linear models to robustly classify images by exploiting t
 
 1. [Robust Face Recognition via Sparse Representation (2009)](http://www.columbia.edu/~jw2966/papers/WYGSM09-PAMI.pdf)
 2. [Towards a Practical Face Recognition System: Robust Alignment and Illumination by Sparse Representation (2012)](http://www.columbia.edu/~jw2966/papers/WWGZMM12-PAMI.pdf)
+3. [Sparsity and Robustness in Face Recognition: A tutorial on how to apply the models and tools correctly](https://arxiv.org/pdf/1111.1014.pdf)
 
 ### Convolutional Dictionary Learning
 
+1. [Learning Convolutional Feature Hierarchies for Visual Recognition (2010)](http://papers.nips.cc/paper/4133-learning-convolutional-feature-hierarchies-for-visual-recognition.pdf)
 ### Convolutional Neural Networks
 
 1. [U-Net: Convolutional Networks for Biomedical Image Segmentation (2015)](https://arxiv.org/pdf/1505.04597.pdf)
