@@ -12,6 +12,7 @@ These articles look at linear models to robustly classify images by exploiting t
 3. [Sparsity and Robustness in Face Recognition: A tutorial on how to apply the models and tools correctly (2011)](https://arxiv.org/pdf/1111.1014.pdf)
 
 ### Convolutional Dictionary Learning
+Warning: the Yan LeCunn paper doesn't produce nice reproducible results.
 
 1. [Learning Convolutional Feature Hierarchies for Visual Recognition (2010)](http://papers.nips.cc/paper/4133-learning-convolutional-feature-hierarchies-for-visual-recognition.pdf)
 
